@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>¿Borrar {{ producto.nombre }}?</h2>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Sí, borrar</button>
+    <a href="{% url 'app_artista:disponibles' %}">Cancelar</a>
+</form>
+{% endblock %}
